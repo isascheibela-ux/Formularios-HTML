@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atendimento</title>
+</head>
+<body>
+    <main>
+        <section>
+            <h2>Atendimento:</h2>
+            <form action="" method="post" name="cadastro_aluno" id="cadastro_aluno">
+                <label for="nome_aluno">Nome do Aluno:</label>
+                <input type="text" name="nome_aluno" id="nome_aluno" size="50px">
+                <br><br>
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" size="50px">
+                <br><br>
+                <label for="telefone">Telefone:</label>
+                <input type="tel" name="telefone" id="telefone" size="50px">
+                <br><br>
+                <select name="tipo_de_atendimento" id="tipo_de_atendimento">
+                    <option value="duvida">Dúvida</option>
+                    <option value="reclamacao">Reclamação</option>
+                    <option value="sugestao">Sugestão</option>
+                </select>
+                <br><br>
+                <label for="prioridade">Prioridade:</label>
+                <input type="radio" name="prioridade" id="alta" value="Alta">Alta
+                <input type="radio" name="prioridade" id="media" value="Média">Média
+                <input type="radio" name="prioridade" id="baixa" value="Baixa">Baixa
+                <br><br>
+                <label for="descricao">Descrição detalhada:</label>
+                <textarea name="descricao" id="descricao" rows="4" cols="50"></textarea>
+                <br><br>
+                <label for="anexo">Anexo de arquivo:</label>
+                <input type="file" name="anexo" id="anexo">
+                <br><br>
+                <label for="checkbox">Checkbox para autorizar contato:</label>
+                <input type="checkbox" name="checkbox" id="checkbox">
+                <br><br>
+                <input type="submit" name="enviar" value="Enviar">
+                <input type="reset" name="limpar" value="Limpar">
+            </form>
+        </section>
+    </main>
+</body>
+</html>

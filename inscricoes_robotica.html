@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrições para Robótica</title>
+</head>
+<body>
+    <main>
+        <section>
+            <h2>Inscrições para Robótica</h2>
+            <form action="" method="post"name="inscricoes" id="inscricoes">
+                <label for="nome">Nome completo:</label>
+                <input type="text" name="nome" id="nome" required>
+                <br><br>
+                <label for="email">Email institucional:</label>
+                <input type="email" name="email" id="email" required>
+                <br><br>
+                <label for="curso">Curso:</label>
+                <input type="text" name="curso" id="curso" required>
+                <br><br>
+                <label for="serie">Série/ano:</label>
+                <input type="text" name="serie" id="serie" required>
+                <br><br>
+                <label for="modalidades">Modalidade de participação:</label>
+                <input type="radio" name="modalidades" id="olimpiada" value="Olimpiada">Olimpíada
+                <input type="radio" name="modalidades" id="projeto" value="Projeto">Projeto
+                <br><br>
+                <label for="equipe">Nome da equipe:</label>
+                <input type="text" name="equipe" id="equipe">
+                <br><br>
+                <label for="integrantes">Quantidade de integrantes:</label>
+                <input type="number" name="integrantes" id="integrantes" min="2" max="5" required>
+                <br><br>
+                <label for="lista">Lista de integrantes:</label>
+                <textarea name="lista" id="lista"></textarea>
+                <br><br>
+                <label for="equipamentos">Necessita de equipamentos especiais?</label>
+                <input type="radio" name="equipamentos" id="sim" value="Sim">Sim
+                <input type="radio" name="equipamentos" id="nao" value="Não">Não
+                <br><br>
+                <label for="proposta">Upload de proposta de projeto:</label>
+                <input type="file" name="proposta" id="proposta">Arquivo
+                <br><br>
+                <label for="regulamento">Aceite de regulamento:</label>
+                <input type="checkbox" name="regulamento" id="regulamento" required>
+                <label for="regulamento">Li e concordo com o regulamento</label>
+                <br><br>
+                <input type="submit" name="enviar" value="Enviar">
+                <input type="submit" name="limpar" value="Limpar">
